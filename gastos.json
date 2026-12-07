@@ -1,0 +1,11 @@
+{
+  "mes": "Setembro 2026",
+  "entrada": 3500,
+  "gastos": [
+    { "id": 1, "categoria": "Moradia", "emoji": "🏠", "valor": 700, "observacao": "Aluguel do apartamento" },
+    { "id": 2, "categoria": "Alimentação", "emoji": "🍔", "valor": 250 },
+    { "id": 3, "categoria": "Transporte", "emoji": "🚌", "valor": 100, "observacao": null },
+    { "id": 4, "categoria": "Lazer", "emoji": "🎮", "valor": 80, "parcelas": 2 },
+    { "id": 5, "categoria": "Contas", "emoji": "💡", "valor": 120, "parcelas": null, "observacao": "Luz e internet" }
+  ]
+}
