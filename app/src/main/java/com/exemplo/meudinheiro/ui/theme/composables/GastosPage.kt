@@ -45,7 +45,6 @@ fun GastosPage(viewModel: GastosPageViewModel, onGastoClick: (Gasto) -> Unit) {
                 title = { Text("Gastos") },
                 actions = {
                     TextButton(
-                        // enquanto está carregando, o botão fica cinza e não deixa clicar
                         enabled = !isLoading,
                         onClick = {
                             viewModel.download()

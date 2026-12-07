@@ -72,7 +72,7 @@ fun GastoDetailPage(viewModel: GastoDetailPageViewModel, gastoId: String) {
                         )
                         Text("Valor: R$ ${state.data.valor}")
 
-                        // Int? -> se vier nulo, o gasto foi à vista
+
                         Text(
                             if (state.data.parcelas != null) {
                                 "Parcelas: ${state.data.parcelas}x"
@@ -81,7 +81,6 @@ fun GastoDetailPage(viewModel: GastoDetailPageViewModel, gastoId: String) {
                             }
                         )
 
-                        // String? -> se vier nulo, mostra um texto padrão
                         Text(state.data.observacao ?: "Sem observação")
                     }
                 }

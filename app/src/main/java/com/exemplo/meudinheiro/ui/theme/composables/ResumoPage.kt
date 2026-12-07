@@ -40,7 +40,6 @@ fun ResumoPage(viewModel: ResumoPageViewModel, onVerGastosClick: () -> Unit) {
                 title = { Text("Meu Dinheiro") },
                 actions = {
                     TextButton(
-                        // enquanto está carregando, o botão fica cinza e não deixa clicar
                         enabled = !isLoading,
                         onClick = {
                             viewModel.download()
