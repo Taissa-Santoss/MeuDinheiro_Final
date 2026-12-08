@@ -6,6 +6,11 @@
     { "id": 2, "categoria": "Alimentação", "emoji": "🍔", "valor": 250 },
     { "id": 3, "categoria": "Transporte", "emoji": "🚌", "valor": 100, "observacao": null },
     { "id": 4, "categoria": "Lazer", "emoji": "🎮", "valor": 80, "parcelas": 2 },
-    { "id": 5, "categoria": "Contas", "emoji": "💡", "valor": 120, "parcelas": null, "observacao": "Luz e internet" }
+    { "id": 5, "categoria": "Contas", "emoji": "💡", "valor": 120, "parcelas": null, "observacao": "Luz e internet" },
+    { "id": 6, "categoria": "Saúde", "emoji": "💊", "valor": 150, "observacao": "Consulta e remédios" },
+    { "id": 7, "categoria": "Educação", "emoji": "📚", "valor": 200, "parcelas": 4, "observacao": "Curso online" },
+    { "id": 8, "categoria": "Assinaturas", "emoji": "📺", "valor": 55, "observacao": "Streaming e música" },
+    { "id": 9, "categoria": "Mercado", "emoji": "🛒", "valor": 420, "observacao": "Compras do mês" },
+    { "id": 10, "categoria": "Vestuário", "emoji": "👕", "valor": 180, "parcelas": 3 }
   ]
 }

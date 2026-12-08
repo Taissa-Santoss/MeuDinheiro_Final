@@ -6,7 +6,7 @@ import com.exemplo.meudinheiro.models.Resumo as AppResumo
 
 object JSONPlaceholder {
     const val URL_DADOS =
-        "https://raw.githubusercontent.com/Taissa-Santoss/meu-dinheiro/main/gastos.json"
+        "https://raw.githubusercontent.com/Taissa-Santoss/MeuDinheiro_Final/refs/heads/main/gastos.json"
 
     @Serializable
     data class Dados(
