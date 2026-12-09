@@ -1,5 +1,4 @@
 package com.exemplo.meudinheiro.models
-
 sealed class SuspendState<out SuccessDataType> {
 
     data class Success<out T>(val data: T) : SuspendState<T>()
