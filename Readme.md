@@ -18,7 +18,7 @@ Todas as telas dão feedback para cada estado da operação assíncrona: carrega
 - Android Studio: Quail 3 | 2026.1.3
 - JDK 11 ou superior
 - Android SDK: 37
-- Gradle: 25
+- Gradle: 25 / Gradle 9.5.0
 - Emulador: com Android 13 (API 33) ou superior
 - Conexão com a internet, porque os dados são baixados do GitHub
 - Git, para clonar o repositório
